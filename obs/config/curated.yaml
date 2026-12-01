@@ -111,6 +111,36 @@ blocks:
       water_set/hsp90_kung: [cmpd_9~cmpd_7, cmpd_9~cmpd_8]
       water_set/hsp90_woodhead: [1~3, 4~1]
 
+  S:
+    description: >-
+      Three systems per set of Fig. S23 of the OpenFE benchmark paper's SI, where
+      OpenFE does poorly, in between and well (edgewise RMSE against experiment).
+      Scaffold hopping, with too few edges per system to rank, is block D_conv.
+    rbfe:
+      - charge_annihilation_set/ptp1b
+      - charge_annihilation_set/thrombin
+      - charge_annihilation_set/tyk2
+      - fragments/mcl1
+      - fragments/p38
+      - fragments/t4_lysozyme
+      - jacs_set/ptp1b
+      - jacs_set/bace
+      - jacs_set/jnk1
+      - janssen_bace/bace_ciordia_prospective
+      - janssen_bace/bace_p3_arg368_in
+      - janssen_bace/keranen_p2
+      - mcs_docking_set/renin
+      - mcs_docking_set/hne
+      - merck/cmet
+      - merck/pfkfb3
+      - merck/tnks2
+      - miscellaneous_set/btk
+      - miscellaneous_set/hiv1_protease
+      - miscellaneous_set/cdk8
+      - water_set/hsp90_kung
+      - water_set/hsp90_woodhead
+      - water_set/brd4
+
   G:
     description: ABFE, for comparison with the RBFE results in blocks A and C.
     abfe:
