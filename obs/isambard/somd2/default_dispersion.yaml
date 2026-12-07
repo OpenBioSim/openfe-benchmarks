@@ -1,0 +1,3 @@
+# The default protocol with the long-range dispersion correction.
+base: default
+use_dispersion_correction: true
