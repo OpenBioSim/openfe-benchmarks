@@ -29,7 +29,8 @@ slurm:
   max_jobs: 32
   # Times an unfinished leg is resubmitted (restarting from its checkpoint).
   max_attempts: 3
-  extra: []
+  # nid010154 fails to create CUDA contexts (out of memory at job start).
+  extra: ["--exclude=nid010154"]
 
 # Each job submits more legs when it finishes, up to 'max_jobs', so the queue keeps
 # itself topped up. Set to false to submit only by running 'benchmarks.py submit'.
