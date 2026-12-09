@@ -42,6 +42,7 @@ set: curated
 blocks:
   S: default
   D_conv: default
+  R: default
 replicates: 3
 
 # Optional: restrict to these systems ("group/system") or edges/ligands

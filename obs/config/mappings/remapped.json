@@ -1,0 +1,57 @@
+[
+  {
+    "id": "CAT-24~CAT-17d_kartograf",
+    "system": "jacs_set/bace",
+    "ligand_a": "CAT-24",
+    "ligand_b": "CAT-17d",
+    "mapping": {
+      "3": 13,
+      "4": 14,
+      "5": 15,
+      "6": 16,
+      "7": 11,
+      "8": 10,
+      "9": 9,
+      "10": 8,
+      "11": 7,
+      "12": 6,
+      "13": 5,
+      "14": 18,
+      "15": 19,
+      "16": 20,
+      "17": 4,
+      "18": 2,
+      "19": 3,
+      "20": 1,
+      "21": 0,
+      "22": 21,
+      "23": 22,
+      "24": 17,
+      "25": 12,
+      "29": 33,
+      "30": 34,
+      "31": 30,
+      "32": 29,
+      "33": 28,
+      "34": 36,
+      "36": 37,
+      "37": 39,
+      "39": 27,
+      "40": 26,
+      "41": 24,
+      "42": 25,
+      "43": 23,
+      "44": 35,
+      "45": 31,
+      "46": 41
+    },
+    "metadata": {
+      "experimental_ddg_kcal_mol": 1.93,
+      "notes": "OpenFE's Kartograf mapping, which leaves the alkyne carbons unmapped, in place of the BioSimSpace one that maps an alkyne carbon onto a hydrogen."
+    },
+    "source": {
+      "network": "industry_benchmarks_network.json",
+      "edge_id": "CAT-24~CAT-17d"
+    }
+  }
+]

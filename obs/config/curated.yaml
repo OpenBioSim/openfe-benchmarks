@@ -146,3 +146,11 @@ blocks:
     abfe:
       - jacs_set/tyk2
       - water_set/brd4
+
+  R:
+    description: >-
+      Outlier edges rerun with OpenFE's mapping in place of the BioSimSpace one, to
+      test whether the mapping causes the difference from OpenFE.
+    mappings: remapped
+    edges:
+      jacs_set/bace: [CAT-24~CAT-17d_kartograf]
