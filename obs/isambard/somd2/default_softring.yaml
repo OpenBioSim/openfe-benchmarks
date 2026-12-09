@@ -1,0 +1,4 @@
+# The default protocol for inputs that already carry their ghost atom modifications,
+# from soften_ring_ghosts.py.
+base: default
+ghost_modifications: false
