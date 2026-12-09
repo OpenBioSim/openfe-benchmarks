@@ -40,9 +40,9 @@ top_up: true
 # SOMD2 config to use (somd2/<name>.yaml).
 set: curated
 blocks:
+  R: default
   S: default
   D_conv: default
-  R: default
 replicates: 3
 
 # Optional: restrict to these systems ("group/system") or edges/ligands
