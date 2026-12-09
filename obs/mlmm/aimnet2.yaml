@@ -1,0 +1,16 @@
+# As mm.yaml, with the intramolecular energy of the ligand from AIMNet2, using
+# mechanical embedding.
+runtime: 5 ns
+checkpoint_frequency: 500 ps
+frame_frequency: 500 ps
+timestep: 4 fs
+temperature: 298.15 K
+pressure: 1 bar
+num_lambda: 11
+replica_exchange: true
+adaptive_repex: true
+num_energy_neighbours: 3
+platform: cuda
+ml_model: obs/mlmm/aimnet2_model.py:aimnet2
+ml_cuda_graph: false
+ml_embedding: mechanical
