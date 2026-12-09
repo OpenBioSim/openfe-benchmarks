@@ -1,0 +1,15 @@
+# As mm.yaml, with the intramolecular energy of the ligand from ANI-2x, using
+# mechanical embedding.
+runtime: 5 ns
+checkpoint_frequency: 500 ps
+frame_frequency: 500 ps
+timestep: 4 fs
+temperature: 298.15 K
+pressure: 1 bar
+num_lambda: 11
+replica_exchange: true
+adaptive_repex: true
+num_energy_neighbours: 3
+platform: cuda
+ml_model: ani2x
+ml_embedding: mechanical
