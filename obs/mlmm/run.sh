@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Usage: ./run.sh <edge dir> <config> [leg ...]
 #   RUNTIME="100 ps" OUT=smoke ./run.sh obs_output/jacs_set/bace/rbfe/CAT-13o~CAT-13f ani2x free
+# EXTRA passes more options to somd2, e.g. EXTRA="--timestep 2fs".
 # Runs three replicates of each leg (default: bound and free) with obs/mlmm/<config>.yaml,
 # writing to ${OUT:-mlmm_output}/<edge>/<config>/<leg>/rep<n>.
 
@@ -26,7 +27,7 @@ for leg in "${legs[@]}"; do
         [[ -e "${out}/repex_state.pkl" ]] && restart=--restart
         echo "=== ${out} ==="
         somd2 "${edge}/${leg}_lambda_0.bss" --perturbed-system "${edge}/${leg}_lambda_1.bss" \
-            --config "${config}" --output-directory "${out}" "${runtime[@]}" ${restart} \
+            --config "${config}" --output-directory "${out}" "${runtime[@]}" ${EXTRA:-} ${restart} \
             2>&1 | tee -a "${out}.log"
     done
 done
