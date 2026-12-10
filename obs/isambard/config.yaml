@@ -40,6 +40,7 @@ top_up: true
 # SOMD2 config to use (somd2/<name>.yaml).
 set: curated
 blocks:
+  PW: [default_21win, default_chargescaled]
   NG: default_noghostly
   NS: default_nosampling
   GR: default_softring

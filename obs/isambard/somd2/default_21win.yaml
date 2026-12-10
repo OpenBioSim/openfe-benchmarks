@@ -1,0 +1,3 @@
+# The default protocol with 21 lambda windows instead of 11.
+base: default
+num_lambda: 21

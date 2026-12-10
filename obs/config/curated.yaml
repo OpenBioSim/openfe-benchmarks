@@ -167,6 +167,15 @@ blocks:
     edges:
       jacs_set/bace: [CAT-13g~CAT-4p, CAT-13o~CAT-13f]
 
+  PW:
+    description: >-
+      A P3 warhead edge with OpenFE's mapping, rerun with more windows and with the
+      charge scaled schedule, to test whether the poor overlap at the end windows
+      causes the difference from OpenFE.
+    mappings: remapped
+    edges:
+      janssen_bace/bace_p3_arg368_in: [8a~17a_kartograf]
+
   NG:
     description: >-
       An aliphatic-to-aromatic ring edge rerun without ghostly's modifications, to test

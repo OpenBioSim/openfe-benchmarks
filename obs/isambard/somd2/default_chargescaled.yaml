@@ -1,0 +1,3 @@
+# The 21-window protocol with the charge scaled morph schedule.
+base: default_21win
+lambda_schedule: charge_scaled_morph
