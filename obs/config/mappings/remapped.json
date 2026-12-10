@@ -213,5 +213,55 @@
       "network": "industry_benchmarks_network.json",
       "edge_id": "8b~27b"
     }
+  },
+  {
+    "id": "CAT-13g~CAT-4p_ringgrow",
+    "system": "jacs_set/bace",
+    "ligand_a": "CAT-13g",
+    "ligand_b": "CAT-4p",
+    "mapping": {
+      "0": 0,
+      "1": 1,
+      "2": 2,
+      "3": 3,
+      "4": 4,
+      "5": 5,
+      "6": 12,
+      "7": 13,
+      "8": 14,
+      "9": 15,
+      "10": 16,
+      "11": 17,
+      "12": 18,
+      "13": 19,
+      "14": 20,
+      "15": 21,
+      "16": 22,
+      "17": 23,
+      "18": 24,
+      "25": 25,
+      "26": 26,
+      "27": 27,
+      "28": 28,
+      "29": 29,
+      "30": 44,
+      "31": 31,
+      "32": 37,
+      "33": 38,
+      "34": 39,
+      "35": 40,
+      "37": 41,
+      "38": 42,
+      "39": 43,
+      "51": 30
+    },
+    "metadata": {
+      "experimental_ddg_kcal_mol": -0.99,
+      "notes": "The production mapping with the cyclohexyl ring and its hydrogens unmapped, so the phenyl ring is grown rather than morphed from the cyclohexyl one."
+    },
+    "source": {
+      "network": "industry_benchmarks_network.json",
+      "edge_id": "CAT-13g~CAT-4p"
+    }
   }
 ]

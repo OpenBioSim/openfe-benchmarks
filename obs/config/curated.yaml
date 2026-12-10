@@ -153,9 +153,17 @@ blocks:
       test whether the mapping causes the difference from OpenFE.
     mappings: remapped
     edges:
-      jacs_set/bace: [CAT-24~CAT-17d_kartograf]
+      jacs_set/bace: [CAT-24~CAT-17d_kartograf, CAT-13g~CAT-4p_ringgrow]
       janssen_bace/bace_p3_arg368_in:
         [8a~17a_kartograf, 8a~27a_kartograf, 8b~17b_kartograf, 8b~27b_kartograf]
+
+  NS:
+    description: >-
+      Edges where SOMD2 differs from OpenFE with the same mapping and force field,
+      rerun without REST2 and terminal flips, to test whether the extra sampling
+      causes the difference.
+    edges:
+      jacs_set/bace: [CAT-13g~CAT-4p, CAT-13o~CAT-13f]
 
   GR:
     description: >-

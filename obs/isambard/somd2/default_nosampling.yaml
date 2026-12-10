@@ -1,0 +1,4 @@
+# The default protocol without REST2 or terminal flips, to compare with OpenFE's sampling.
+base: default
+rest2_scale: 1.0
+terminal_flip_frequency: null
