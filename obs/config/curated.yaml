@@ -154,7 +154,8 @@ blocks:
     mappings: remapped
     edges:
       jacs_set/bace:
-        [CAT-24~CAT-17d_kartograf, CAT-13g~CAT-4p_ringgrow, CAT-13j~CAT-13g_ringgrow, CAT-13o~CAT-13f_ringgrow]
+        [CAT-24~CAT-17d_kartograf, CAT-13g~CAT-4p_ringgrow, CAT-13j~CAT-13g_ringgrow, CAT-13o~CAT-13f_ringgrow,
+         CAT-4p~CAT-13g_reverse]
       mcs_docking_set/renin: [b1i5o~b1i4e_ringgrow, b1a2m~b1i2a_kartograf]
       janssen_bace/bace_p3_arg368_in:
         [8a~17a_kartograf, 8a~27a_kartograf, 8b~17b_kartograf, 8b~27b_kartograf]

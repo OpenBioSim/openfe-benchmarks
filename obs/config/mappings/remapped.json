@@ -488,5 +488,66 @@
       "network": "industry_benchmarks_network.json",
       "edge_id": "b1a2m~b1i2a"
     }
+  },
+  {
+    "id": "CAT-4p~CAT-13g_reverse",
+    "system": "jacs_set/bace",
+    "ligand_a": "CAT-4p",
+    "ligand_b": "CAT-13g",
+    "mapping": {
+      "0": 0,
+      "1": 1,
+      "2": 2,
+      "3": 3,
+      "4": 4,
+      "5": 5,
+      "6": 19,
+      "7": 24,
+      "8": 23,
+      "9": 22,
+      "10": 21,
+      "11": 20,
+      "12": 6,
+      "13": 7,
+      "14": 8,
+      "15": 9,
+      "16": 10,
+      "17": 11,
+      "18": 12,
+      "19": 13,
+      "20": 14,
+      "21": 15,
+      "22": 16,
+      "23": 17,
+      "24": 18,
+      "25": 25,
+      "26": 26,
+      "27": 27,
+      "28": 28,
+      "29": 29,
+      "30": 51,
+      "31": 31,
+      "32": 50,
+      "33": 48,
+      "34": 45,
+      "35": 43,
+      "36": 41,
+      "37": 32,
+      "38": 33,
+      "39": 34,
+      "40": 35,
+      "41": 37,
+      "42": 38,
+      "43": 39,
+      "44": 30
+    },
+    "metadata": {
+      "experimental_ddg_kcal_mol": 0.99,
+      "notes": "The production CAT-13g~CAT-4p mapping inverted, to run the edge in the reverse direction."
+    },
+    "source": {
+      "network": "industry_benchmarks_network.json",
+      "edge_id": "CAT-13g~CAT-4p"
+    }
   }
 ]
