@@ -86,7 +86,7 @@
       "32": 33
     },
     "metadata": {
-      "experimental_ddg_kcal_mol": -3.59,
+      "experimental_ddg_kcal_mol": -3.15,
       "notes": "OpenFE's Kartograf mapping, which leaves the stereocentre and its methyl unmapped, in place of the BioSimSpace one that keeps them and closes both warhead rings on the stereocentre."
     },
     "source": {
@@ -126,7 +126,7 @@
       "32": 34
     },
     "metadata": {
-      "experimental_ddg_kcal_mol": -2.32,
+      "experimental_ddg_kcal_mol": -1.36,
       "notes": "OpenFE's Kartograf mapping, which leaves the stereocentre and its methyl unmapped, in place of the BioSimSpace one that keeps them and closes both warhead rings on the stereocentre."
     },
     "source": {
@@ -166,7 +166,7 @@
       "40": 43
     },
     "metadata": {
-      "experimental_ddg_kcal_mol": -2.43,
+      "experimental_ddg_kcal_mol": -3.07,
       "notes": "OpenFE's Kartograf mapping, which leaves the stereocentre and its methyl unmapped, in place of the BioSimSpace one that keeps them and closes both warhead rings on the stereocentre."
     },
     "source": {
@@ -206,7 +206,7 @@
       "40": 46
     },
     "metadata": {
-      "experimental_ddg_kcal_mol": -3.37,
+      "experimental_ddg_kcal_mol": -1.46,
       "notes": "OpenFE's Kartograf mapping, which leaves the stereocentre and its methyl unmapped, in place of the BioSimSpace one that keeps them and closes both warhead rings on the stereocentre."
     },
     "source": {
