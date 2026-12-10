@@ -153,7 +153,9 @@ blocks:
       test whether the mapping causes the difference from OpenFE.
     mappings: remapped
     edges:
-      jacs_set/bace: [CAT-24~CAT-17d_kartograf, CAT-13g~CAT-4p_ringgrow]
+      jacs_set/bace:
+        [CAT-24~CAT-17d_kartograf, CAT-13g~CAT-4p_ringgrow, CAT-13j~CAT-13g_ringgrow, CAT-13o~CAT-13f_ringgrow]
+      mcs_docking_set/renin: [b1i5o~b1i4e_ringgrow, b1a2m~b1i2a_kartograf]
       janssen_bace/bace_p3_arg368_in:
         [8a~17a_kartograf, 8a~27a_kartograf, 8b~17b_kartograf, 8b~27b_kartograf]
 
@@ -164,6 +166,13 @@ blocks:
       causes the difference.
     edges:
       jacs_set/bace: [CAT-13g~CAT-4p, CAT-13o~CAT-13f]
+
+  NG:
+    description: >-
+      An aliphatic-to-aromatic ring edge rerun without ghostly's modifications, to test
+      whether they cause SOMD2's difference from OpenFE.
+    edges:
+      jacs_set/bace: [CAT-13g~CAT-4p]
 
   GR:
     description: >-

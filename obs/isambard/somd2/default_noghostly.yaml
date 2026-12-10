@@ -1,0 +1,3 @@
+# The default protocol without ghostly's modifications to the ghost atom terms.
+base: default
+ghost_modifications: false
