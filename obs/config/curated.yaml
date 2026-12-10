@@ -154,6 +154,8 @@ blocks:
     mappings: remapped
     edges:
       jacs_set/bace: [CAT-24~CAT-17d_kartograf]
+      janssen_bace/bace_p3_arg368_in:
+        [8a~17a_kartograf, 8a~27a_kartograf, 8b~17b_kartograf, 8b~27b_kartograf]
 
   GR:
     description: >-
