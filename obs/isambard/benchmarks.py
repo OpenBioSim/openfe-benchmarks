@@ -110,6 +110,9 @@ def find_legs(config):
                 from_file = info.get("mapping_method", {}).get("mapper") == "file"
                 if from_file != bool(options.get("mappings")):
                     continue
+                # Softened inputs carry their own ghost modifications, so only blocks naming them run them.
+                if "softened_ring_ghost_angles" in info and "edges" not in options:
+                    continue
             for leg in config.get("legs") or LEGS:
                 if not (d / f"{leg}_lambda_0.bss").exists():
                     print(f"Warning: {d}/{leg}_lambda_0.bss is missing", file=sys.stderr)
