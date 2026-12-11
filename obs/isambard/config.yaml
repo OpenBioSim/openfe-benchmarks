@@ -41,7 +41,7 @@ top_up: true
 set: curated
 blocks:
   CW: default_chargewin
-  PW: [default_21win, default_chargescaled]
+  PW: [default_21win, default_chargescaled, default_nosampling]
   NG: default_noghostly
   NS: default_nosampling
   GR: default_softring
