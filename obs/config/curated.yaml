@@ -208,3 +208,20 @@ blocks:
     edges:
       jacs_set/bace: [CAT-13g~CAT-4p_softring, CAT-13j~CAT-13g_softring, CAT-13o~CAT-13f_softring]
       mcs_docking_set/renin: [b1i5o~b1i4e_softring]
+
+  F:
+    description: >-
+      The rest of the OpenFE industry benchmark set, to complete it if compute allows.
+    rbfe:
+      - fragments/hsp90_2rings
+      - fragments/hsp90_single_ring
+      - fragments/jak2_set1
+      - fragments/jak2_set2
+      - fragments/liga
+      - fragments/mup1
+      - janssen_bace/ciordia_retro
+      - merck/cdk8
+      - merck/eg5
+      - merck/hif2a
+      - merck/shp2
+      - merck/syk
