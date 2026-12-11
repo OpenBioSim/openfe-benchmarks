@@ -174,7 +174,14 @@ blocks:
       windows moved towards the ends. ptp1b 26charg~32 is a control that already
       matched experiment.
     edges:
-      mcs_docking_set/hne: [14~16, 18~19]
+      mcs_docking_set/hne: [14~16, 18~19, 18~21, 20~21]
+      charge_annihilation_set/ptp1b: [26charg~32]
+
+  C21:
+    description: >-
+      A charge-changing edge whose end windows still don't overlap with the
+      end-weighted spacing, rerun with 21 windows.
+    edges:
       charge_annihilation_set/ptp1b: [26charg~32]
 
   PW:
