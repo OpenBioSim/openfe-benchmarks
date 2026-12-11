@@ -1,0 +1,4 @@
+# The default protocol with its 11 windows moved towards the ends, for charge-changing
+# edges, spaced to equalise the neighbour overlap seen in the production runs.
+base: default
+lambda_values: [0.0, 0.07, 0.155, 0.26, 0.385, 0.52, 0.655, 0.77, 0.87, 0.94, 1.0]

@@ -168,6 +168,15 @@ blocks:
     edges:
       jacs_set/bace: [CAT-13g~CAT-4p, CAT-13o~CAT-13f]
 
+  CW:
+    description: >-
+      Charge-changing edges whose end windows don't overlap, rerun with the 11
+      windows moved towards the ends. ptp1b 26charg~32 is a control that already
+      matched experiment.
+    edges:
+      mcs_docking_set/hne: [14~16, 18~19]
+      charge_annihilation_set/ptp1b: [26charg~32]
+
   PW:
     description: >-
       A P3 warhead edge with OpenFE's mapping, rerun with more windows and with the
