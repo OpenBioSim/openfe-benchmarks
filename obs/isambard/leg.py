@@ -29,13 +29,18 @@ COPY = [
 ]
 
 
-def run_somd2(job, run, work):
+def can_restart(work):
+    # Replica exchange keeps its state in repex_state.pkl, other runs in checkpoint files.
+    return (work / "repex_state.pkl").exists() or any(work.glob("checkpoint_*.s3"))
+
+
+def run_somd2(job, run, work, use_backup=False):
     command = ["somd2", job["system"], "--config", str(run / "somd2.yaml"), "--output-directory", str(work)]
     if job["perturbed_system"]:
         command += ["--perturbed-system", job["perturbed_system"]]
-    # Replica exchange keeps its state in repex_state.pkl, other runs in checkpoint files.
-    restart = (work / "repex_state.pkl").exists() or any(work.glob("checkpoint_*.s3"))
-    command += ["--restart"] if restart else ["--overwrite"]
+    command += ["--restart"] if can_restart(work) else ["--overwrite"]
+    if use_backup:
+        command += ["--use-backup"]
     print(" ".join(command), flush=True)
     # Run in the leg's directory, which is where crash reports are written.
     subprocess.run(command, check=True, cwd=run)
@@ -132,9 +137,14 @@ def main():
     try:
         run_somd2(job, run, work)
     except subprocess.CalledProcessError:
-        if not fall_back(job, run, work):
+        if fall_back(job, run, work):
+            run_somd2(job, run, work)
+        elif can_restart(work):
+            # Retry once from the previous checkpoint, in case the latest one is bad.
+            print(f"{job['id']} failed. Restarting from the backup checkpoint.", flush=True)
+            run_somd2(job, run, work, use_backup=True)
+        else:
             raise
-        run_somd2(job, run, work)
     analysis = analyse(work)
     analysis["timestep"] = str(yaml.safe_load((run / "somd2.yaml").read_text()).get("timestep"))
     copy_results(work, output, job["copy_trajectories"])
