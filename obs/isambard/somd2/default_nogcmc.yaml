@@ -1,0 +1,3 @@
+# The default protocol without GCMC, so the bound leg runs at constant pressure.
+base: default
+gcmc: false
